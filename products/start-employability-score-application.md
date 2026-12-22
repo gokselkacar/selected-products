@@ -4,11 +4,11 @@
 
 A learner wants to know which skills to practise for a job. A college wants to see where a whole class needs help. START uses the same role-based assessments to answer both questions.
 
-The platform is not open to everyone yet. START's website has a [waitlist](https://startnew.ca/platform/assessments-employability-score).
+The platform has not launched publicly yet. START's website has a [waitlist](https://startnew.ca/platform/assessments-employability-score).
 
 ## My role
 
-I work on product requirements, user journeys and delivery for web and mobile, with AI coding agents. StartNew Technologies owns this product, including its code, design, content and name. This page describes my part in it.
+I lead the product and delivery work, from requirements and user journeys to checking the result. I direct AI coding agents across web and mobile.
 
 ![Web practice result with feedback and next steps. The screen explains that practice does not change the role’s Employability Score.](../assets/screenshots/start-employability-score-application/04-web-practice-result.webp)
 
@@ -20,13 +20,13 @@ The screen above shows a practice result. It says that practice does not change 
 2. **Choose a skill.** The learner can practise at junior, intermediate or expert level, or take a level assessment.
 3. **Review the result.** The Employability Score shows strengths and gaps for the target role. The learner sees what to practise next.
 
-The assessments are available on mobile and web.
+The platform supports assessments on mobile and web.
 
 ## Product design and checks
 
-I turn product needs into requirements and acceptance criteria. I work on the user journeys for learners, institutions and administrators, then check the result against the criteria.
+I set the requirements and acceptance criteria. I lead the design of the user journeys for learners, institutions and administrators, then check the result against the criteria.
 
-START's library has more than 10,000 assessment questions. I worked on its AI-assisted curation and quality checks.
+I also directed the AI-assisted curation of START's library of more than 10,000 assessment questions, including cleaning and quality checks.
 
 [Assessments and Employability Score](https://startnew.ca/platform/assessments-employability-score) · [START Coach](https://startnew.ca/platform/start-coach) · [For institutions](https://startnew.ca/institutions)
 
@@ -143,5 +143,7 @@ Colleges and training providers get a branded portal. Staff can follow a cohort�
 ![Admin view of role readiness and skill gaps](../assets/screenshots/start-employability-score-application/13-institution-readiness.webp)
 
 </details>
+
+The START Employability Score Platform is a StartNew Technologies product. The company owns its code, design, content and name.
 
 [All six projects](../README.md) · [How I work](https://github.com/gokselkacar/how-i-work) · Next, [START Jobs](start-jobs-career-readiness-events-platform.md)

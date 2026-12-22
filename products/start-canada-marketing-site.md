@@ -6,7 +6,7 @@ The [START Canada site](https://startnew.ca/) explains the platform to learners,
 
 ## My role
 
-I work on the site’s content structure, product presentation and development. StartNew Technologies owns the site, including its code, design, content and name. This page describes my part in it.
+I lead the work on the site’s content structure, product presentation and development.
 
 ![START Coach page showing the film preview and playback control](../assets/screenshots/start-canada-marketing-site/05-start-coach.webp)
 
@@ -18,7 +18,7 @@ On the [START Coach page](https://startnew.ca/platform/start-coach), a visitor c
 
 ## Site structure
 
-I use AI coding agents for development. The site has separate pages for the platform, individual products, institutions, employers and high schools. The contact form routes enquiries by purpose. Support requests and newsletter sign-ups have their own routes.
+I direct development with AI coding agents. The site has separate pages for the platform, individual products, institutions, employers and high schools. The contact form routes enquiries by purpose. Support requests and newsletter sign-ups have their own routes.
 
 ## Screens
 
@@ -51,5 +51,7 @@ I use AI coding agents for development. The site has separate pages for the plat
 ![Platform overview page](../assets/screenshots/start-canada-marketing-site/03-platform.webp)
 
 </details>
+
+The START Canada site belongs to StartNew Technologies, including its code, design, content and name.
 
 [All six projects](../README.md) · [How I work](https://github.com/gokselkacar/how-i-work) · Next, [Options Master](options-master.md)

@@ -6,7 +6,7 @@
 
 ## My role
 
-I work on the product's development and maintenance with AI coding agents. StartNew Technologies owns this product, including its code, design, content and name. This page describes my part in it.
+I lead the product work and direct development and maintenance with AI coding agents.
 
 ![Online workshop page with an Attend panel and a date still to be announced](../assets/screenshots/start-jobs-career-readiness-events-platform/03-event-detail.webp)
 
@@ -32,5 +32,7 @@ My work covers the public event pages, registration, confirmation emails, accoun
 ![Event list with filters and registration links](../assets/screenshots/start-jobs-career-readiness-events-platform/02-events-grid.webp)
 
 </details>
+
+START Jobs is a StartNew Technologies product. The company owns its code, design, content and name.
 
 [All six projects](../README.md) · [How I work](https://github.com/gokselkacar/how-i-work) · Next, [Start Yachts](start-yachts-project.md)

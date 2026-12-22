@@ -1,11 +1,11 @@
 <p>
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/readme/catalog-header-small.svg">
-  <img src="./assets/readme/banner.webp" width="100%" alt="Selected products. Product work with a team of AI agents. Six case studies, private source, public summaries.">
+  <img src="./assets/readme/banner.webp" width="100%" alt="Selected products. Product work I lead with a team of AI agents. Six case studies, private source, public summaries.">
 </picture>
 </p>
 
-Four of these are StartNew Technologies products that I work on as an AI Solution Developer. The other two are personal projects. One is an options research tool with a paper journal that places no trades. The other is a jewelry concept with a ring configurator, which I own together with another person. I use AI coding agents on all six.
+I lead the day-to-day product and development work on four StartNew Technologies products. The other two are personal projects. One is an options research tool with a paper journal that places no trades. The other is a jewelry concept with a ring configurator, which I own together with another person. I direct AI coding agents on all six.
 
 The source code is private, so each page shows the product, my role and what it does.
 

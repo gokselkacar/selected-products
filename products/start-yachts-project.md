@@ -6,7 +6,7 @@
 
 ## My role
 
-I work on the web app and the services behind it with AI coding agents. StartNew Technologies owns this product, including its code, design, content and name. This page describes my part in it.
+I lead the product work and direct AI coding agents across the web app and the services behind it.
 
 ![Inventory with search filters, prices and boat listings](../assets/screenshots/start-yachts-project/04-inventory.webp)
 
@@ -47,5 +47,7 @@ Owners looking for a marine specialist can describe the job in a separate servic
 ![Marine services page with links to request a recommendation and browse service categories](../assets/screenshots/start-yachts-project/05-services.webp)
 
 </details>
+
+Start Yachts is a StartNew Technologies product. The company owns its code, design, content and name.
 
 [All six projects](../README.md) · [How I work](https://github.com/gokselkacar/how-i-work) · Next, [START Canada](start-canada-marketing-site.md)
