@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="132" viewBox="0 0 360 132" role="img" aria-labelledby="title desc">
+  <title id="title">Selected products</title>
+  <desc id="desc">Four products at StartNew Technologies and two personal projects.</desc>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x=".6" y=".6" width="358.8" height="130.8" rx="14" fill="#111a29" stroke="#2a3b51" stroke-width="1.2"/>
+    <text x="18" y="29" font-size="12" fill="#93b7ff" font-weight="685" text-anchor="start" letter-spacing="1.36">SIX CASE STUDIES</text>
+    <text x="17" y="68" font-size="27" fill="#f2f6fc" font-weight="690" text-anchor="start" letter-spacing="-0.6">Selected</text>
+    <text x="17" y="100" font-size="27" fill="#93b7ff" font-weight="690" text-anchor="start" letter-spacing="-0.6">products</text>
+    <g transform="translate(43 -14) scale(.51)"><rect x="380" y="62" width="179" height="134" rx="14" fill="#345183" stroke="#7099df" stroke-width="2"/><rect x="363" y="82" width="178" height="135" rx="14" fill="#21365e" stroke="#94b6ee" stroke-width="2"/><rect x="345" y="102" width="178" height="133" rx="14" fill="#e9f2ff" stroke="none" stroke-width="0"/><rect x="357" y="115" width="154" height="20" rx="5" fill="#ccdafa" stroke="none" stroke-width="0"/><circle cx="368" cy="125" r="3.25" fill="#5c78a9"/><circle cx="379" cy="125" r="3.25" fill="#5c78a9"/><circle cx="390" cy="125" r="3.25" fill="#5c78a9"/><rect x="359" y="147" width="38" height="73" rx="6" fill="#a2c0ef" stroke="none" stroke-width="0"/><path d="M411 152h59M411 163h41" fill="none" stroke="#566fa0" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/><rect x="410" y="197" width="15" height="21" rx="3" fill="#4675c7" stroke="none" stroke-width="0"/><rect x="432" y="189" width="15" height="29" rx="3" fill="#4675c7" stroke="none" stroke-width="0"/><rect x="454" y="176" width="15" height="42" rx="3" fill="#16a88b" stroke="none" stroke-width="0"/><rect x="476" y="184" width="15" height="34" rx="3" fill="#4675c7" stroke="none" stroke-width="0"/></g>
+  </g>
+</svg>
