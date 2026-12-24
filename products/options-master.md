@@ -1,6 +1,6 @@
 # Options Master
 
-**Personal project · Research and paper trading only**
+**Private prototype · Research and paper trading only**
 
 A screenshot tells me what I saw. It doesn’t tell me why I thought a setup was worth following. I built a journal with AI coding agents to keep the evidence, the assumptions and the follow-up together.
 
@@ -8,9 +8,9 @@ A screenshot tells me what I saw. It doesn’t tell me why I thought a setup was
 
 ## Who confirms the numbers?
 
-OCR reads a broker screenshot. I confirm each value before using it in a scenario. If a provider isn’t connected, the dashboard shows that it’s waiting. The app never fills a gap with invented prices.
+OCR reads a broker screenshot. I check the bid and ask against the original before using a row in a scenario. If either price is missing or unclear, the row needs correction. The dashboard shows when a quote provider is disconnected.
 
-The journal records the idea and what happened next. It can’t place a trade or make a live recommendation.
+I’m still checking how the simulator and paper journal handle the number of contracts. The app can’t place a trade or make a live recommendation.
 
 [See the research screens](#screens) · [Follow the data](#how-it-is-built) · [All six projects](../README.md)
 
@@ -47,7 +47,7 @@ Next.js and TypeScript handle the dashboard and server-side quote requests. Prov
 ```mermaid
 flowchart TD
     A[Broker screenshot] --> B[OCR suggestion]
-    B --> C[Confirm each value]
+    B --> C[Confirm bid and ask]
     D[Manual entry] --> C
     C --> E[Compare scenarios]
     Q[Server-side quote lookup] --> F[Research dashboard]
