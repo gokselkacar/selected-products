@@ -4,6 +4,8 @@
 
 **My sister brought the idea and the design. I turned them into a working website.**
 
+**[Open the live site](https://seedring.design/)**. It's a demo, so the waitlist form doesn't save your email.
+
 My sister imagined a ring with flower seeds inside. You'd wear it, then bury it so the ring could break down in the soil. She designed the rings, chose the colors and designed the site in Figma, a design tool. I built the site with AI tools that write code and kept improving it.
 
 <picture>

@@ -38,7 +38,7 @@ StartNew Technologies owns these four products, including their code, design, co
 | [Start Yachts](products/start-yachts-project.md) | [startyachts.com](https://www.startyachts.com/) | Next.js, TypeScript |
 | [START Canada Marketing Site](products/start-canada-marketing-site.md) | [startnew.ca](https://startnew.ca/) | Next.js, TypeScript |
 | [Options Master](products/options-master.md) | Private | Next.js, TypeScript, SQLite, Vitest |
-| [Seed Jewelry](products/seed-jewelry.md) | Private | Vite, React, Leaflet |
+| [Seed Jewelry](products/seed-jewelry.md) | [seedring.design](https://seedring.design/) | Vite, React, Leaflet |
 
 ## About the screenshots
 
