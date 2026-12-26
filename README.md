@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I lead the day-to-day product and development work on four StartNew Technologies products. The other two are personal projects. One is an options research tool with a paper journal that places no trades. The other is a jewelry concept with a ring configurator, which I own together with another person. I direct AI coding agents on all six.
+I lead the day-to-day product and development work on four StartNew Technologies products. The other two are personal projects. One is Options Master, where I learn how stock options work by testing scenarios and keeping a paper journal. It places no trades. The other is a jewelry concept with a ring configurator, which I own together with another person. I direct AI coding agents on all six.
 
 The source code is private, so each page shows the product, my role and what it does.
 
@@ -25,7 +25,7 @@ StartNew Technologies owns these four products, including their code, design, co
 ## Personal projects
 
 <p align="center">
-<a href="products/options-master.md"><img src="./assets/readme/case-research-tool.svg" width="352" alt="Options research journal. Options Master. Quote lookup, evidence capture, scenario review and a paper journal. It places no trades. Read case study."></a>
+<a href="products/options-master.md"><img src="./assets/readme/case-research-tool.svg" width="352" alt="Options Master. A stock rises, but a call loses value. Change volatility and time, compare the outcomes and record a paper decision."></a>
 <a href="products/seed-jewelry.md"><img src="./assets/readme/case-concept.svg" width="352" alt="Ring configurator. Seed Jewelry. A biodegradable jewelry concept with a ring configurator and a planting map. Read case study."></a>
 </p>
 
@@ -37,7 +37,7 @@ StartNew Technologies owns these four products, including their code, design, co
 | [START Jobs](products/start-jobs-career-readiness-events-platform.md) | [startjobs.ca](https://startjobs.ca/) | PHP, JavaScript |
 | [Start Yachts](products/start-yachts-project.md) | [startyachts.com](https://www.startyachts.com/) | Next.js, TypeScript |
 | [START Canada Marketing Site](products/start-canada-marketing-site.md) | [startnew.ca](https://startnew.ca/) | Next.js, TypeScript |
-| [Options Master](products/options-master.md) | Private | Next.js, TypeScript, SQLite, Tesseract.js |
+| [Options Master](products/options-master.md) | Private | Next.js, TypeScript, SQLite, Vitest |
 | [Seed Jewelry](products/seed-jewelry.md) | Private | Vite, React, Leaflet |
 
 ## About the screenshots
