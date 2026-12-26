@@ -47,6 +47,43 @@ I saved a **pass**. I wrote down why I wanted a fresh quote before reconsidering
   <img src="../assets/screenshots/options-master/04-journal-phone.webp" width="320" alt="Phone view of the EXMP journal. The saved pass records yesterday’s quote and the possible $13.75 loss at 6% IV.">
 </p>
 
+## How it is built
+
+Options Master runs on my Mac. The source code is private, so here’s how the parts fit together.
+
+### What stays on my Mac
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../assets/screenshots/options-master/05-architecture-phone.webp">
+  <img src="../assets/screenshots/options-master/05-architecture.webp" alt="On my Mac, the browser runs the screens and calculations. It talks to a local server, which saves the paper journal. The server looks up public data outside my Mac when I ask, and sends ChatGPT only what I approve.">
+</picture>
+
+### When can I open a paper position?
+
+A paper position lets me practice without risking real money. Before I can open one, the app runs these main checks.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../assets/screenshots/options-master/06-price-checks-phone.webp">
+  <img src="../assets/screenshots/options-master/06-price-checks.webp" alt="1. Does the option have both a bid and an ask? If not: I have to correct that quote or remove it. 2. Is the quote from the same trading session and at most 15 minutes old? 3. Are the bid-ask gap and the possible loss within my limits? 4. Did I record my reason, what would prove it wrong and a dated source? 5. At my target price, would I make a profit at expiry after all costs? If check 2, 3, 4 or 5 fails: With valid inputs, I can still run a simulation or save a pass or a watch. If all pass: I can open a paper position if the remaining checks also pass.">
+</picture>
+
+### What each tool does
+
+| Tool | Job |
+|---|---|
+| Next.js and React | They display the app in my browser and run its local server. |
+| TypeScript | It lets my browser and the server share the same code for calculations and checks. |
+| SQLite | It stores my paper journal in a single file on my Mac. |
+| macOS PDFKit | It reads the text of a PDF on my Mac. |
+| Vitest | It runs all 187 automated tests. |
+
+### Why I built it this way
+
+- **Missing prices stay missing.** If the bid or the ask is missing, the app never guesses it. I have to correct that quote or remove it.
+- **The server checks again.** It answers only requests addressed to my Mac. Before it saves a paper position, it checks the inputs and calculates the result itself.
+- **My original decision stays intact.** When I close a paper position, my paper journal adds a second version and keeps the first.
+- **ChatGPT is optional.** I approve exactly what is sent. Each approval works once, for a few minutes, and any change needs a new one. The app blocks answers with numbers, certain trading words or source numbers that don’t exist. I still check whether each source supports the answer.
+
 ## How I tested it
 
 I ran both scenarios in Chromium and WebKit at phone and laptop widths. A separate calculation came within five cents per contract in both cases.
