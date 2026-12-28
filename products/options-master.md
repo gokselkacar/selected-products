@@ -1,5 +1,13 @@
 # Options Master
 
+I use Options Master on my own computer to simulate option trades. Watch what happens when I move the days forward without changing the stock price.
+
+[<img src="../assets/screenshots/options-master/00-above-water.webp" alt="Play Above water. Above the sea, “Above water, you make money.” Below the surface, “Under water, you lose it.”">](https://gokselkacar.github.io/films/above-water/)
+
+**[Watch the demo: Above water](https://gokselkacar.github.io/films/above-water/)** · 34 seconds, with sound.
+
+Here is one trade I tried in it.
+
 **The stock went up. Why did the option lose money?**
 
 A call gives me the right to buy shares at a set price by a deadline. I simulated one call on EXMP, a fictional stock. Over four days the stock rose from **$100 to $101**, yet the call lost **$13.75**.
@@ -24,12 +32,6 @@ Implied volatility (IV) is the number for those expected swings. I lowered it fr
   <img src="../assets/screenshots/options-master/01-same-iv.webp" alt="The same chart with IV at 10.62%. The stock at $101 is past break-even at $100.23. The estimated profit is $47.89.">
 </picture>
 
-### The film
-
-[<img src="../assets/screenshots/options-master/00-film.webp" alt="Play the film Up one dollar. Stock candles climb to $101. One red candle falls: my option, minus $13.75. Simulated option trade.">](https://gokselkacar.github.io/films/up-one-dollar/)
-
-**[Watch the film: Up one dollar](https://gokselkacar.github.io/films/up-one-dollar/)** · 56 seconds, with sound. The app calculated every number in it.
-
 ## What the app shows
 
 Options Master is my personal research and learning tool. I can compare contracts and change one assumption at a time.
@@ -47,9 +49,13 @@ The most I can lose is the $205 I paid. Once I break even, my profit grows as th
   <img src="../assets/screenshots/options-master/02-full-range.webp" alt="The full range of the chart. At 6% IV, the estimated loss levels off near $205 at low stock prices. The estimate crosses zero at $101.18 and rises past $2,000.">
 </picture>
 
-### What the film changed in the app
+### What an earlier film changed in the app
 
-While we made the film, I asked why it showed none of the app’s charts. The app drew gains and losses only as thin lines, seen from far away. That led to the **Profit and loss** chart. I can drag the stock price or change the IV and see where I break even.
+[<img src="../assets/screenshots/options-master/00-film.webp" alt="Play the film Up one dollar. Stock candles climb to $101. One red candle falls: my option, minus $13.75. Simulated option trade.">](https://gokselkacar.github.io/films/up-one-dollar/)
+
+**[Watch the film: Up one dollar](https://gokselkacar.github.io/films/up-one-dollar/)** · 56 seconds, with sound. The app calculated every number in it.
+
+While we made that film, I asked why it showed none of the app’s charts. The app drew gains and losses only as thin lines, seen from far away. That led to the **Profit and loss** chart. I can drag the stock price or change the IV and see where I break even.
 
 AI viewers seeing the film for the first time had to guess what “Exit IV” meant. The field now says “expected swings” below its name.
 
