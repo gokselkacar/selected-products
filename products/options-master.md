@@ -62,7 +62,7 @@ AI viewers seeing the film for the first time had to guess what “Exit IV” me
 ## What I knew and what I assumed
 
 - **Recorded prices.** The stock closed at $100. The bid for the call was $1.95 per share. The seller asked $2.05. The app shows when each price was recorded.
-- **My assumptions.** I used the asking price as my entry. I chose the $101 stock price, the date and the lower IV.
+- **My assumptions.** I used the asking price as my entry. The example assumes a $101 stock price, the date and the lower IV.
 - **Still missing.** The bid and ask came from the previous trading day. I could simulate the call, but I needed a fresh quote to open a paper position. When I removed the ask, the simulator excluded that contract.
 
 <picture>
