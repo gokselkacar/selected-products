@@ -8,10 +8,6 @@ Part of the price I paid was for the chance of a bigger rise before the deadline
 
 Implied volatility (IV) is the number for those expected swings. I lowered it from 10.62% to 6%.
 
-[<img src="../assets/screenshots/options-master/00-film.webp" alt="Play Up one dollar. I lost $13.75 on a simulated option trade.">](https://gokselkacar.github.io/films/up-one-dollar/)
-
-**[Watch the film: Up one dollar](https://gokselkacar.github.io/films/up-one-dollar/)** · 56 seconds, with sound. The app calculated every number in it.
-
 ### Same stock price, two results
 
 **When IV falls to 6%, I lose $13.75.** The stock would have to reach $101.18 for me to break even.
@@ -27,6 +23,12 @@ Implied volatility (IV) is the number for those expected swings. I lowered it fr
   <source media="(max-width: 720px)" srcset="../assets/screenshots/options-master/01-same-iv-phone.webp">
   <img src="../assets/screenshots/options-master/01-same-iv.webp" alt="The same chart with IV at 10.62%. The stock at $101 is past break-even at $100.23. The estimated profit is $47.89.">
 </picture>
+
+### The film
+
+[<img src="../assets/screenshots/options-master/00-film.webp" alt="Play the film Up one dollar. Stock candles climb to $101. One red candle falls: my option, minus $13.75. Simulated option trade.">](https://gokselkacar.github.io/films/up-one-dollar/)
+
+**[Watch the film: Up one dollar](https://gokselkacar.github.io/films/up-one-dollar/)** · 56 seconds, with sound. The app calculated every number in it.
 
 ## What the app shows
 
