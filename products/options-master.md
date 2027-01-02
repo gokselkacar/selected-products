@@ -127,4 +127,4 @@ Options Master has no broker connection. It places no trades and gives no invest
 
 I designed the product and set its limits. AI coding agents built it with me. The source code is private.
 
-[All six projects](../README.md) · [How I work](https://github.com/gokselkacar/how-i-work) · Next, [Seed Jewelry](seed-jewelry.md)
+[All six projects](../README.md) · [How I work](https://github.com/gokselkacar/how-i-work) · Next, [SeedRing](seedring.md)

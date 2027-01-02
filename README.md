@@ -26,7 +26,7 @@ StartNew Technologies owns these four products, including their code, design, co
 
 <p align="center">
 <a href="products/options-master.md"><img src="./assets/readme/case-research-tool.svg" width="352" alt="Options Master. A stock rises, but a call loses value. Change volatility and time, compare the outcomes and record a paper decision."></a>
-<a href="products/seed-jewelry.md"><img src="./assets/readme/case-concept.svg" width="352" alt="Ring configurator. Seed Jewelry. A biodegradable jewelry concept with a ring configurator and a planting map. Read case study."></a>
+<a href="products/seedring.md"><img src="./assets/readme/case-concept.svg" width="352" alt="Ring configurator. SeedRing. A concept for a ring with flower seeds inside. Design one, then bury it on a city map. Read case study."></a>
 </p>
 
 ## Technologies by product
@@ -38,7 +38,7 @@ StartNew Technologies owns these four products, including their code, design, co
 | [Start Yachts](products/start-yachts-project.md) | [startyachts.com](https://www.startyachts.com/) | Next.js, TypeScript |
 | [START Canada Marketing Site](products/start-canada-marketing-site.md) | [startnew.ca](https://startnew.ca/) | Next.js, TypeScript |
 | [Options Master](products/options-master.md) | Private | Next.js, TypeScript, SQLite, Vitest |
-| [Seed Jewelry](products/seed-jewelry.md) | [seedring.design](https://seedring.design/) | Vite, React, Leaflet |
+| [SeedRing](products/seedring.md) | [seedring.design](https://seedring.design/) | Vite, React, Leaflet |
 
 ## About the screenshots
 
